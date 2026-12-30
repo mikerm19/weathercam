@@ -1,0 +1,2 @@
+# weathercam
+WeatherCam Streamer Setup
